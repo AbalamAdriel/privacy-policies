@@ -29,7 +29,7 @@ privacy-policies/
 │   └── styles.css         ← estilos globales compartidos por todas las páginas
 │
 ├── shapematch/
-│   └── index.html         ← política de ShapeMatch (migración pendiente)
+│   └── index.html         ← política de ShapeMatch (publicada)
 │
 └── nuevo-juego/
     └── index.html         ← espacio reservado para el próximo juego
@@ -118,5 +118,5 @@ No es necesario modificar ninguna otra política ni la hoja de estilos.
 
 | Aplicación | Carpeta | Estado |
 | --- | --- | --- |
-| ShapeMatch | `shapematch/` | Migración pendiente: falta incorporar el texto vigente de la política. |
+| ShapeMatch | `shapematch/` | Publicada. Texto migrado sin cambios desde [privacy-policy-shapematch](https://github.com/AbalamAdriel/privacy-policy-shapematch) (última actualización: 1 de abril de 2026). |
 | Nuevo juego | `nuevo-juego/` | En preparación: la política se redactará con información verificada antes del lanzamiento. |
