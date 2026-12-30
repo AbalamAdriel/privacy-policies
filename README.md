@@ -37,6 +37,9 @@ privacy-policies/
 ├── lumomaze/
 │   └── index.html         ← política de Lumo: Laberintos de Luz (publicada)
 │
+├── mathquest/
+│   └── index.html         ← política de MathQuest, español e inglés (publicada)
+│
 └── nuevo-juego/
     └── index.html         ← espacio reservado para el próximo juego
 ```
@@ -49,6 +52,7 @@ Cada carpeta de aplicación contiene un único `index.html`. GitHub Pages sirve 
 | ShapeMatch | `https://abalamadriel.github.io/privacy-policies/shapematch/` |
 | Nonogramas | `https://abalamadriel.github.io/privacy-policies/nonogramas/` |
 | Lumo: Laberintos de Luz | `https://abalamadriel.github.io/privacy-policies/lumomaze/` |
+| MathQuest | `https://abalamadriel.github.io/privacy-policies/mathquest/` |
 | Nuevo juego | `https://abalamadriel.github.io/privacy-policies/nuevo-juego/` |
 
 ## Tecnologías utilizadas
@@ -129,4 +133,5 @@ No es necesario modificar ninguna otra política ni la hoja de estilos.
 | ShapeMatch | `shapematch/` | Publicada. Texto migrado sin cambios desde [privacy-policy-shapematch](https://github.com/AbalamAdriel/privacy-policy-shapematch) (última actualización: 1 de abril de 2026). |
 | Nonogramas | `nonogramas/` | Publicada (última actualización: 16 de diciembre de 2026). Identificador: `com.DanVaz.Nonogramas`. |
 | Lumo: Laberintos de Luz | `lumomaze/` | Publicada (última actualización: 29 de diciembre de 2026). No recopila datos; en Seguridad de los datos de Play Console se responde «No». |
+| MathQuest | `mathquest/` | Publicada en español e inglés (última actualización: 30 de diciembre de 2026). Paquete: `com.solsticegame.mathquest`. Juego dirigido también a niños. |
 | Nuevo juego | `nuevo-juego/` | En preparación: la política se redactará con información verificada antes del lanzamiento. |

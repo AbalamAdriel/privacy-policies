@@ -454,6 +454,15 @@ code {
 
 .policy-header h1 { margin-top: 0.75rem; }
 
+.policy-lang { margin: 1rem 0 0; }
+
+/* Segunda versión de idioma dentro de la misma página */
+.policy-translation {
+  margin-top: 3.5rem;
+  padding-top: 2.5rem;
+  border-top: 1px solid var(--border);
+}
+
 .policy-meta {
   display: flex;
   flex-wrap: wrap;
