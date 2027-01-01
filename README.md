@@ -35,7 +35,7 @@ privacy-policies/
 │   └── index.html         ← política de Nonogramas (publicada)
 │
 ├── lumomaze/
-│   └── index.html         ← política de Lumo: Laberintos de Luz (publicada)
+│   └── index.html         ← política de LumoMaze (publicada)
 │
 ├── mathquest/
 │   └── index.html         ← política de MathQuest, español e inglés (publicada)
@@ -51,7 +51,7 @@ Cada carpeta de aplicación contiene un único `index.html`. GitHub Pages sirve 
 | Directorio | `https://abalamadriel.github.io/privacy-policies/` |
 | ShapeMatch | `https://abalamadriel.github.io/privacy-policies/shapematch/` |
 | Nonogramas | `https://abalamadriel.github.io/privacy-policies/nonogramas/` |
-| Lumo: Laberintos de Luz | `https://abalamadriel.github.io/privacy-policies/lumomaze/` |
+| LumoMaze | `https://abalamadriel.github.io/privacy-policies/lumomaze/` |
 | MathQuest | `https://abalamadriel.github.io/privacy-policies/mathquest/` |
 | Nuevo juego | `https://abalamadriel.github.io/privacy-policies/nuevo-juego/` |
 
@@ -132,6 +132,6 @@ No es necesario modificar ninguna otra política ni la hoja de estilos.
 | --- | --- | --- |
 | ShapeMatch | `shapematch/` | Publicada. Texto migrado sin cambios desde [privacy-policy-shapematch](https://github.com/AbalamAdriel/privacy-policy-shapematch) (última actualización: 1 de abril de 2026). Paquete: `com.DanVaz.ShapeMatch`. |
 | Nonogramas | `nonogramas/` | Publicada (última actualización: 16 de diciembre de 2026). Identificador: `com.DanVaz.Nonogramas`. |
-| Lumo: Laberintos de Luz | `lumomaze/` | Publicada (última actualización: 29 de diciembre de 2026). No recopila datos; en Seguridad de los datos de Play Console se responde «No». |
+| LumoMaze | `lumomaze/` | Publicada (última actualización: 31 de diciembre de 2026). Paquete: `com.solsticegame.lumomaze`. No recopila datos; en Seguridad de los datos de Play Console se responde «No». |
 | MathQuest | `mathquest/` | Publicada en español e inglés (última actualización: 30 de diciembre de 2026). Paquete: `com.solsticegame.mathquest`. Juego dirigido también a niños. |
 | Nuevo juego | `nuevo-juego/` | En preparación: la política se redactará con información verificada antes del lanzamiento. |
